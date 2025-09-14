@@ -1,5 +1,6 @@
 {
   "name": "tech-challenge-frontend",
+<<<<<<< HEAD
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -15,5 +16,22 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.1",
     "vite": "^5.0.0"
+=======
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"No tests configured\""
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.5"
+>>>>>>> f293c92e3ffd5c0e834ff6436a0f331ae47ee5f2
   }
 }

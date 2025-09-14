@@ -1,6 +1,23 @@
+<<<<<<< HEAD
 version: "3.8"
 services:
   frontend:
     build: .
     ports:
       - "3000:80"
+=======
+version: '3.8'
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: http://host.docker.internal:3000/api
+    image: tech-challenge-frontend:latest
+    ports:
+      - "5173:80"
+    environment:
+      - VITE_API_URL=http://host.docker.internal:3000/api
+    restart: unless-stopped
+>>>>>>> f293c92e3ffd5c0e834ff6436a0f331ae47ee5f2

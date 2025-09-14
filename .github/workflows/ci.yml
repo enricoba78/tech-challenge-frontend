@@ -1,11 +1,22 @@
 name: CI
+<<<<<<< HEAD
 on:
   push:
     branches: [ "main" ]
+=======
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+>>>>>>> f293c92e3ffd5c0e834ff6436a0f331ae47ee5f2
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+<<<<<<< HEAD
       - uses: actions/checkout@v3
       - name: Setup Node.js
         uses: actions/setup-node@v3
@@ -13,3 +24,16 @@ jobs:
           node-version: 18
       - run: npm install
       - run: npm run build
+=======
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 18
+      - run: npm ci
+      - run: npm run build
+      - run: npm test || echo "No tests configured"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+>>>>>>> f293c92e3ffd5c0e834ff6436a0f331ae47ee5f2
