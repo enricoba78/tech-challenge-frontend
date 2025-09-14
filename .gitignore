@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.vscode
+npm-debug.log
+.DS_Store
+/*.zip
